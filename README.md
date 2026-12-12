@@ -1,4 +1,4 @@
-# MasterAI 1.0 - 1v1 --1V9--Limit Hold'em
+# MasterAI 1.0 - 1v1 --1V9--Limit Hold'em|德州AI
 
 [![GitHub stars](https://img.shields.io/github/stars/deeptexas-ai/masterai-holdem-1v1?style=for-the-badge)](https://github.com/deeptexas-ai/masterai-holdem-1v1)
 [![Winrate](https://img.shields.io/badge/Winrate-78%25-red?style=for-the-badge)](performance.md)
